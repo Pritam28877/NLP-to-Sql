@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.db
+data/
+*.log
+.DS_Store
+
+
+
+
+
+
